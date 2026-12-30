@@ -1,0 +1,9 @@
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# Local build intermediates
+macos/.build_tmp/
+
+# Personal prompt/notes directory
+00-Files/
