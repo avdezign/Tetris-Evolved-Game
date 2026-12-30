@@ -2,8 +2,8 @@
 
 Two complete, independent, offline-ready editions built from a single shared game engine:
 
-1. **Standalone HTML Edition** — `Tetris_Evolved.html` (one self-contained file, zero external dependencies)
-2. **Standalone Native macOS Application** — `Tetris Evolved.app` (Universal `arm64` + `x86_64` macOS app bundle with native menus, icon, full-screen, and `~/Library/Application Support` persistence)
+1. **Standalone HTML Edition** — [Tetris_Evolved.html](https://github.com/avdezign/Tetris-Evolved-Game/blob/main/Tetris_Evolved.html) ([Direct Download](https://raw.githubusercontent.com/avdezign/Tetris-Evolved-Game/main/Tetris_Evolved.html)) — one self-contained file, zero external dependencies
+2. **Standalone Native macOS Application** — [Tetris Evolved.app](https://github.com/avdezign/Tetris-Evolved-Game/tree/main/Tetris%20Evolved.app) — Universal `arm64` + `x86_64` macOS app bundle with native menus, icon, full-screen, and `~/Library/Application Support` persistence
 
 Both editions run the **exact same game engine** and provide identical modes, difficulty levels, special pieces, visual themes, procedural synth music and SFX, scoring rules, achievements, and progression.
 
